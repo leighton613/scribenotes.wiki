@@ -14,10 +14,10 @@
 * widely used, runs the world's most workloads
 * major U.S. insurance companies use, while may not be adapted by new applications
 * tree structure:
- * with data layouts as tree structure;
+ * with data layouts as tree structure
 * Cons:
  * Limited ability to write arbitrary queries, needs for loops to navigate tree structure;
- * Changing hierarchy structure can breaks the whole application
+ * Changing hierarchy structure can breaks the whole application;
  * Lacks of physical data independence;
 * Example: [IBM IMS](https://www-01.ibm.com/software/data/ims/)
 
@@ -61,7 +61,7 @@
  | 2       | enha | neha@cs | 20 | 3.5 |
  | 3       | lin | lin@math | 33 | 3.9 |
  | 4       | leighton | leighton@ee | 18 | 3.0 |
- * Schema: `Student(sid: int, name: string, login: string, age: int)`
+ * Schema: `Student(sid: int, name: string, login: string, age: int, gpa: float)`
 
 * Terminology
 
