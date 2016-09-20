@@ -4,8 +4,8 @@
 * Basic concepts
 * Data definition language (DDLs)
 * Integrity Constraints (ICs)
-* Data Manipulation Language Selection Queries (DML)
-* ER --translate--to--> Relational model
+* Data Manipulation Language Selection Queries (DML) *(Not mentioned in Lec 4)*
+* ER --translate--to--> Relational model *(Not mentioned in Lec 4)*
 
 ## Data Model History
 ### Information Management System (IMS), 1968
